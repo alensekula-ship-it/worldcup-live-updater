@@ -1,7 +1,7 @@
 {
   "source": "football-data.org",
-  "generatedAt": "2026-12-18 23:25 UTC",
-  "lastUpdate": "2026-12-18 23:25 UTC",
+  "generatedAt": "2026-12-19 02:28 UTC",
+  "lastUpdate": "2026-12-19 02:28 UTC",
   "competition": {
     "id": 2000,
     "name": "FIFA World Cup",
@@ -124405,7 +124405,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T00:20:31Z",
+      "lastUpdated": "2026-12-19T01:32:00Z",
       "homeTeam": {
         "id": 3,
         "name": "Bayer 04 Leverkusen",
@@ -125467,7 +125467,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T00:20:31Z",
+      "lastUpdated": "2026-12-19T01:32:01Z",
       "homeTeam": {
         "id": 1920,
         "name": "Fortuna Sittard",
@@ -126411,7 +126411,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T00:20:31Z",
+      "lastUpdated": "2026-12-19T01:32:01Z",
       "homeTeam": {
         "id": 17,
         "name": "SC Freiburg",
@@ -349909,7 +349909,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T00:20:31Z",
+      "lastUpdated": "2026-12-19T01:32:00Z",
       "homeTeam": {
         "id": 3,
         "name": "Bayer 04 Leverkusen",
@@ -350971,7 +350971,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T00:20:31Z",
+      "lastUpdated": "2026-12-19T01:32:01Z",
       "homeTeam": {
         "id": 1920,
         "name": "Fortuna Sittard",
@@ -351915,7 +351915,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T00:20:31Z",
+      "lastUpdated": "2026-12-19T01:32:01Z",
       "homeTeam": {
         "id": 17,
         "name": "SC Freiburg",
@@ -505112,7 +505112,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "standings": [
@@ -508761,7 +508761,7 @@
       "seasonId": 2502,
       "seasonStart": "2026-08-21",
       "seasonEnd": "2027-05-30",
-      "lastSuccessfulUpdate": "2026-12-18 23:23 UTC"
+      "lastSuccessfulUpdate": "2026-12-19 02:27 UTC"
     },
     "ELC": {
       "status": "connected",
@@ -508788,7 +508788,7 @@
       "seasonId": 2522,
       "seasonStart": "2026-08-28",
       "seasonEnd": "2027-05-22",
-      "lastSuccessfulUpdate": "2026-12-18 23:24 UTC"
+      "lastSuccessfulUpdate": "2026-12-19 02:27 UTC"
     },
     "SA": {
       "status": "connected",
@@ -508815,7 +508815,7 @@
       "seasonId": 2493,
       "seasonStart": "2026-08-07",
       "seasonEnd": "2027-05-23",
-      "lastSuccessfulUpdate": "2026-12-18 23:24 UTC"
+      "lastSuccessfulUpdate": "2026-12-19 02:27 UTC"
     },
     "PPL": {
       "status": "connected",
