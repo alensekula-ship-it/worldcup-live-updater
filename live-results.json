@@ -1,7 +1,7 @@
 {
   "source": "football-data.org",
-  "generatedAt": "2026-12-20 19:48 UTC",
-  "lastUpdate": "2026-12-20 19:48 UTC",
+  "generatedAt": "2026-12-20 23:04 UTC",
+  "lastUpdate": "2026-12-20 23:04 UTC",
   "competition": {
     "id": 2000,
     "name": "FIFA World Cup",
@@ -127320,11 +127320,11 @@
       },
       "id": 567386,
       "utcDate": "2026-12-20T18:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T20:48:24Z",
+      "lastUpdated": "2026-12-20T20:59:04Z",
       "homeTeam": {
         "id": 9136,
         "name": "CF Estrela da Amadora",
@@ -127386,11 +127386,11 @@
       },
       "id": 565893,
       "utcDate": "2026-12-20T18:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T20:47:52Z",
+      "lastUpdated": "2026-12-20T21:22:32Z",
       "homeTeam": {
         "id": 6,
         "name": "FC Schalke 04",
@@ -127406,10 +127406,10 @@
         "crest": "https://crests.football-data.org/18.png"
       },
       "score": {
-        "winner": "DRAW",
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 1,
+          "home": 2,
           "away": 1
         },
         "halfTime": {
@@ -127452,11 +127452,11 @@
       },
       "id": 558795,
       "utcDate": "2026-12-20T19:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T20:48:24Z",
+      "lastUpdated": "2026-12-20T21:55:04Z",
       "homeTeam": {
         "id": 674,
         "name": "PSV",
@@ -127472,15 +127472,15 @@
         "crest": "https://crests.football-data.org/684.png"
       },
       "score": {
-        "winner": "DRAW",
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 0,
+          "home": 1,
           "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "odds": {
@@ -127518,11 +127518,11 @@
       },
       "id": 558483,
       "utcDate": "2026-12-20T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T20:47:52Z",
+      "lastUpdated": "2026-12-20T22:40:56Z",
       "homeTeam": {
         "id": 102,
         "name": "Atalanta BC",
@@ -127541,12 +127541,12 @@
         "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 0,
-          "away": 0
+          "home": 2,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         }
       },
       "odds": {
@@ -127584,11 +127584,11 @@
       },
       "id": 564796,
       "utcDate": "2026-12-20T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T19:55:04Z",
+      "lastUpdated": "2026-12-20T22:52:40Z",
       "homeTeam": {
         "id": 560,
         "name": "RC Deportivo La Coruña",
@@ -127604,15 +127604,15 @@
         "crest": "https://crests.football-data.org/86.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       },
       "odds": {
@@ -127650,11 +127650,11 @@
       },
       "id": 567389,
       "utcDate": "2026-12-20T20:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T20:33:28Z",
+      "lastUpdated": "2026-12-20T23:26:16Z",
       "homeTeam": {
         "id": 5530,
         "name": "CD Santa Clara",
@@ -127670,15 +127670,15 @@
         "crest": "https://crests.football-data.org/5543.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "odds": {
@@ -225943,272 +225943,7 @@
       "referees": []
     }
   ],
-  "live": [
-    {
-      "area": {
-        "id": 2187,
-        "name": "Portugal",
-        "code": "POR",
-        "flag": "https://crests.football-data.org/765.svg"
-      },
-      "competition": {
-        "id": 2017,
-        "name": "Primeira Liga",
-        "code": "PPL",
-        "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/PPL.png"
-      },
-      "season": {
-        "id": 2526,
-        "startDate": "2026-08-08",
-        "endDate": "2027-05-16",
-        "currentMatchday": 15,
-        "winner": null
-      },
-      "id": 567386,
-      "utcDate": "2026-12-20T18:00:00Z",
-      "status": "IN_PLAY",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "lastUpdated": "2026-12-20T20:48:24Z",
-      "homeTeam": {
-        "id": 9136,
-        "name": "CF Estrela da Amadora",
-        "shortName": "Amadora",
-        "tla": "AMA",
-        "crest": "https://crests.football-data.org/9136.png"
-      },
-      "awayTeam": {
-        "id": 5575,
-        "name": "CS Marítimo",
-        "shortName": "Marítimo",
-        "tla": "CSM",
-        "crest": "https://crests.football-data.org/5575.png"
-      },
-      "score": {
-        "winner": "DRAW",
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": 1,
-          "away": 1
-        },
-        "halfTime": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": [
-        {
-          "id": 176759,
-          "name": "Vitor Ferreira",
-          "type": "REFEREE",
-          "nationality": "Portugal"
-        }
-      ]
-    },
-    {
-      "area": {
-        "id": 2088,
-        "name": "Germany",
-        "code": "DEU",
-        "flag": "https://crests.football-data.org/759.svg"
-      },
-      "competition": {
-        "id": 2002,
-        "name": "Bundesliga",
-        "code": "BL1",
-        "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/BL1.png"
-      },
-      "season": {
-        "id": 2522,
-        "startDate": "2026-08-28",
-        "endDate": "2027-05-22",
-        "currentMatchday": 14,
-        "winner": null
-      },
-      "id": 565893,
-      "utcDate": "2026-12-20T18:30:00Z",
-      "status": "IN_PLAY",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "lastUpdated": "2026-12-20T20:47:52Z",
-      "homeTeam": {
-        "id": 6,
-        "name": "FC Schalke 04",
-        "shortName": "Schalke",
-        "tla": "S04",
-        "crest": "https://crests.football-data.org/6.png"
-      },
-      "awayTeam": {
-        "id": 18,
-        "name": "Borussia Mönchengladbach",
-        "shortName": "M'gladbach",
-        "tla": "BMG",
-        "crest": "https://crests.football-data.org/18.png"
-      },
-      "score": {
-        "winner": "DRAW",
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": 1,
-          "away": 1
-        },
-        "halfTime": {
-          "home": 1,
-          "away": 0
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": [
-        {
-          "id": 43922,
-          "name": "Benjamin Brand",
-          "type": "REFEREE",
-          "nationality": "Germany"
-        }
-      ]
-    },
-    {
-      "area": {
-        "id": 2163,
-        "name": "Netherlands",
-        "code": "NLD",
-        "flag": "https://crests.football-data.org/8601.svg"
-      },
-      "competition": {
-        "id": 2003,
-        "name": "Eredivisie",
-        "code": "DED",
-        "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/ED.png"
-      },
-      "season": {
-        "id": 2493,
-        "startDate": "2026-08-07",
-        "endDate": "2027-05-23",
-        "currentMatchday": 17,
-        "winner": null
-      },
-      "id": 558795,
-      "utcDate": "2026-12-20T19:00:00Z",
-      "status": "IN_PLAY",
-      "matchday": 17,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "lastUpdated": "2026-12-20T20:48:24Z",
-      "homeTeam": {
-        "id": 674,
-        "name": "PSV",
-        "shortName": "PSV",
-        "tla": "PSV",
-        "crest": "https://crests.football-data.org/674.png"
-      },
-      "awayTeam": {
-        "id": 684,
-        "name": "PEC Zwolle",
-        "shortName": "Zwolle",
-        "tla": "ZWO",
-        "crest": "https://crests.football-data.org/684.png"
-      },
-      "score": {
-        "winner": "DRAW",
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": 0,
-          "away": 0
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": [
-        {
-          "id": 81036,
-          "name": "Robin Hensgens",
-          "type": "REFEREE",
-          "nationality": "Netherlands"
-        }
-      ]
-    },
-    {
-      "area": {
-        "id": 2114,
-        "name": "Italy",
-        "code": "ITA",
-        "flag": "https://crests.football-data.org/784.svg"
-      },
-      "competition": {
-        "id": 2019,
-        "name": "Serie A",
-        "code": "SA",
-        "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/c111.png"
-      },
-      "season": {
-        "id": 2494,
-        "startDate": "2026-08-23",
-        "endDate": "2027-05-30",
-        "currentMatchday": 16,
-        "winner": null
-      },
-      "id": 558483,
-      "utcDate": "2026-12-20T19:45:00Z",
-      "status": "IN_PLAY",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "lastUpdated": "2026-12-20T20:47:52Z",
-      "homeTeam": {
-        "id": 102,
-        "name": "Atalanta BC",
-        "shortName": "Atalanta",
-        "tla": "ATA",
-        "crest": "https://crests.football-data.org/102.png"
-      },
-      "awayTeam": {
-        "id": 113,
-        "name": "SSC Napoli",
-        "shortName": "Napoli",
-        "tla": "NAP",
-        "crest": "https://crests.football-data.org/113.png"
-      },
-      "score": {
-        "winner": "DRAW",
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": 0,
-          "away": 0
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": [
-        {
-          "id": 11043,
-          "name": "Maurizio Mariani",
-          "type": "REFEREE",
-          "nationality": "Italy"
-        }
-      ]
-    }
-  ],
+  "live": [],
   "finished": [
     {
       "area": {
@@ -353487,9 +353222,271 @@
           "nationality": "Spain"
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
+    {
+      "area": {
+        "id": 2187,
+        "name": "Portugal",
+        "code": "POR",
+        "flag": "https://crests.football-data.org/765.svg"
+      },
+      "competition": {
+        "id": 2017,
+        "name": "Primeira Liga",
+        "code": "PPL",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/PPL.png"
+      },
+      "season": {
+        "id": 2526,
+        "startDate": "2026-08-08",
+        "endDate": "2027-05-16",
+        "currentMatchday": 15,
+        "winner": null
+      },
+      "id": 567386,
+      "utcDate": "2026-12-20T18:00:00Z",
+      "status": "FINISHED",
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "lastUpdated": "2026-12-20T20:59:04Z",
+      "homeTeam": {
+        "id": 9136,
+        "name": "CF Estrela da Amadora",
+        "shortName": "Amadora",
+        "tla": "AMA",
+        "crest": "https://crests.football-data.org/9136.png"
+      },
+      "awayTeam": {
+        "id": 5575,
+        "name": "CS Marítimo",
+        "shortName": "Marítimo",
+        "tla": "CSM",
+        "crest": "https://crests.football-data.org/5575.png"
+      },
+      "score": {
+        "winner": "DRAW",
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": 1,
+          "away": 1
+        },
+        "halfTime": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [
+        {
+          "id": 176759,
+          "name": "Vitor Ferreira",
+          "type": "REFEREE",
+          "nationality": "Portugal"
+        }
+      ]
+    },
+    {
+      "area": {
+        "id": 2088,
+        "name": "Germany",
+        "code": "DEU",
+        "flag": "https://crests.football-data.org/759.svg"
+      },
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "season": {
+        "id": 2522,
+        "startDate": "2026-08-28",
+        "endDate": "2027-05-22",
+        "currentMatchday": 14,
+        "winner": null
+      },
+      "id": 565893,
+      "utcDate": "2026-12-20T18:30:00Z",
+      "status": "FINISHED",
+      "matchday": 14,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "lastUpdated": "2026-12-20T21:22:32Z",
+      "homeTeam": {
+        "id": 6,
+        "name": "FC Schalke 04",
+        "shortName": "Schalke",
+        "tla": "S04",
+        "crest": "https://crests.football-data.org/6.png"
+      },
+      "awayTeam": {
+        "id": 18,
+        "name": "Borussia Mönchengladbach",
+        "shortName": "M'gladbach",
+        "tla": "BMG",
+        "crest": "https://crests.football-data.org/18.png"
+      },
+      "score": {
+        "winner": "HOME_TEAM",
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": 2,
+          "away": 1
+        },
+        "halfTime": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [
+        {
+          "id": 43922,
+          "name": "Benjamin Brand",
+          "type": "REFEREE",
+          "nationality": "Germany"
+        }
+      ]
+    },
+    {
+      "area": {
+        "id": 2163,
+        "name": "Netherlands",
+        "code": "NLD",
+        "flag": "https://crests.football-data.org/8601.svg"
+      },
+      "competition": {
+        "id": 2003,
+        "name": "Eredivisie",
+        "code": "DED",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/ED.png"
+      },
+      "season": {
+        "id": 2493,
+        "startDate": "2026-08-07",
+        "endDate": "2027-05-23",
+        "currentMatchday": 17,
+        "winner": null
+      },
+      "id": 558795,
+      "utcDate": "2026-12-20T19:00:00Z",
+      "status": "FINISHED",
+      "matchday": 17,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "lastUpdated": "2026-12-20T21:55:04Z",
+      "homeTeam": {
+        "id": 674,
+        "name": "PSV",
+        "shortName": "PSV",
+        "tla": "PSV",
+        "crest": "https://crests.football-data.org/674.png"
+      },
+      "awayTeam": {
+        "id": 684,
+        "name": "PEC Zwolle",
+        "shortName": "Zwolle",
+        "tla": "ZWO",
+        "crest": "https://crests.football-data.org/684.png"
+      },
+      "score": {
+        "winner": "HOME_TEAM",
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": 1,
+          "away": 0
+        },
+        "halfTime": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [
+        {
+          "id": 81036,
+          "name": "Robin Hensgens",
+          "type": "REFEREE",
+          "nationality": "Netherlands"
+        }
+      ]
+    },
+    {
+      "area": {
+        "id": 2114,
+        "name": "Italy",
+        "code": "ITA",
+        "flag": "https://crests.football-data.org/784.svg"
+      },
+      "competition": {
+        "id": 2019,
+        "name": "Serie A",
+        "code": "SA",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "season": {
+        "id": 2494,
+        "startDate": "2026-08-23",
+        "endDate": "2027-05-30",
+        "currentMatchday": 16,
+        "winner": null
+      },
+      "id": 558483,
+      "utcDate": "2026-12-20T19:45:00Z",
+      "status": "FINISHED",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "lastUpdated": "2026-12-20T22:40:56Z",
+      "homeTeam": {
+        "id": 102,
+        "name": "Atalanta BC",
+        "shortName": "Atalanta",
+        "tla": "ATA",
+        "crest": "https://crests.football-data.org/102.png"
+      },
+      "awayTeam": {
+        "id": 113,
+        "name": "SSC Napoli",
+        "shortName": "Napoli",
+        "tla": "NAP",
+        "crest": "https://crests.football-data.org/113.png"
+      },
+      "score": {
+        "winner": "DRAW",
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": 2,
+          "away": 2
+        },
+        "halfTime": {
+          "home": 1,
+          "away": 2
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [
+        {
+          "id": 11043,
+          "name": "Maurizio Mariani",
+          "type": "REFEREE",
+          "nationality": "Italy"
+        }
+      ]
+    },
     {
       "area": {
         "id": 2224,
@@ -353513,11 +353510,11 @@
       },
       "id": 564796,
       "utcDate": "2026-12-20T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T19:55:04Z",
+      "lastUpdated": "2026-12-20T22:52:40Z",
       "homeTeam": {
         "id": 560,
         "name": "RC Deportivo La Coruña",
@@ -353533,15 +353530,15 @@
         "crest": "https://crests.football-data.org/86.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       },
       "odds": {
@@ -353579,11 +353576,11 @@
       },
       "id": 567389,
       "utcDate": "2026-12-20T20:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T20:33:28Z",
+      "lastUpdated": "2026-12-20T23:26:16Z",
       "homeTeam": {
         "id": 5530,
         "name": "CD Santa Clara",
@@ -353599,15 +353596,15 @@
         "crest": "https://crests.football-data.org/5543.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "odds": {
@@ -353621,7 +353618,9 @@
           "nationality": "Portugal"
         }
       ]
-    },
+    }
+  ],
+  "upcoming": [
     {
       "area": {
         "id": 2187,
@@ -508896,14 +508895,14 @@
                 "tla": "CD ",
                 "crest": "https://crests.football-data.org/5530.png"
               },
-              "playedGames": 14,
+              "playedGames": 15,
               "form": null,
               "won": 7,
-              "draw": 4,
+              "draw": 5,
               "lost": 3,
-              "points": 25,
-              "goalsFor": 20,
-              "goalsAgainst": 12,
+              "points": 26,
+              "goalsFor": 21,
+              "goalsAgainst": 13,
               "goalDifference": 8
             },
             {
@@ -509029,14 +509028,14 @@
                 "tla": "CDN",
                 "crest": "https://crests.football-data.org/5529.png"
               },
-              "playedGames": 14,
+              "playedGames": 15,
               "form": null,
               "won": 5,
-              "draw": 1,
+              "draw": 2,
               "lost": 8,
-              "points": 16,
-              "goalsFor": 14,
-              "goalsAgainst": 24,
+              "points": 17,
+              "goalsFor": 15,
+              "goalsAgainst": 25,
               "goalDifference": -10
             },
             {
@@ -509048,14 +509047,14 @@
                 "tla": "MOR",
                 "crest": "https://crests.football-data.org/583.png"
               },
-              "playedGames": 14,
+              "playedGames": 15,
               "form": null,
               "won": 4,
-              "draw": 3,
+              "draw": 4,
               "lost": 7,
-              "points": 15,
-              "goalsFor": 17,
-              "goalsAgainst": 26,
+              "points": 16,
+              "goalsFor": 18,
+              "goalsAgainst": 27,
               "goalDifference": -9
             },
             {
@@ -509067,14 +509066,14 @@
                 "tla": "GUI",
                 "crest": "https://crests.football-data.org/5543.png"
               },
-              "playedGames": 14,
+              "playedGames": 15,
               "form": null,
               "won": 3,
-              "draw": 5,
+              "draw": 6,
               "lost": 6,
-              "points": 14,
-              "goalsFor": 14,
-              "goalsAgainst": 14,
+              "points": 15,
+              "goalsFor": 15,
+              "goalsAgainst": 15,
               "goalDifference": 0
             },
             {
@@ -509086,14 +509085,14 @@
                 "tla": "AMA",
                 "crest": "https://crests.football-data.org/9136.png"
               },
-              "playedGames": 14,
+              "playedGames": 15,
               "form": null,
               "won": 3,
-              "draw": 5,
+              "draw": 6,
               "lost": 6,
-              "points": 14,
-              "goalsFor": 21,
-              "goalsAgainst": 26,
+              "points": 15,
+              "goalsFor": 22,
+              "goalsAgainst": 27,
               "goalDifference": -5
             },
             {
@@ -509143,14 +509142,14 @@
                 "tla": "CSM",
                 "crest": "https://crests.football-data.org/5575.png"
               },
-              "playedGames": 13,
+              "playedGames": 14,
               "form": null,
               "won": 2,
-              "draw": 2,
+              "draw": 3,
               "lost": 9,
-              "points": 8,
-              "goalsFor": 13,
-              "goalsAgainst": 28,
+              "points": 9,
+              "goalsFor": 14,
+              "goalsAgainst": 29,
               "goalDifference": -15
             },
             {
@@ -509628,7 +509627,7 @@
       "seasonId": 2518,
       "seasonStart": "2026-08-16",
       "seasonEnd": "2027-05-30",
-      "lastSuccessfulUpdate": "2026-12-20 19:47 UTC"
+      "lastSuccessfulUpdate": "2026-12-20 23:03 UTC"
     },
     "BL1": {
       "status": "connected",
@@ -509637,7 +509636,7 @@
       "seasonId": 2522,
       "seasonStart": "2026-08-28",
       "seasonEnd": "2027-05-22",
-      "lastSuccessfulUpdate": "2026-12-20 19:48 UTC"
+      "lastSuccessfulUpdate": "2026-12-20 23:03 UTC"
     },
     "SA": {
       "status": "connected",
@@ -509646,7 +509645,7 @@
       "seasonId": 2494,
       "seasonStart": "2026-08-23",
       "seasonEnd": "2027-05-30",
-      "lastSuccessfulUpdate": "2026-12-20 19:48 UTC"
+      "lastSuccessfulUpdate": "2026-12-20 23:04 UTC"
     },
     "FL1": {
       "status": "connected",
@@ -509664,7 +509663,7 @@
       "seasonId": 2493,
       "seasonStart": "2026-08-07",
       "seasonEnd": "2027-05-23",
-      "lastSuccessfulUpdate": "2026-12-20 19:48 UTC"
+      "lastSuccessfulUpdate": "2026-12-20 23:04 UTC"
     },
     "PPL": {
       "status": "connected",
@@ -509673,7 +509672,7 @@
       "seasonId": 2526,
       "seasonStart": "2026-08-08",
       "seasonEnd": "2027-05-16",
-      "lastSuccessfulUpdate": "2026-12-20 19:48 UTC"
+      "lastSuccessfulUpdate": "2026-12-20 23:04 UTC"
     },
     "BSA": {
       "status": "connected",
